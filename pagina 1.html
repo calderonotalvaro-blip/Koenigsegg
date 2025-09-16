@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Koenigsegg</title>
+  <link rel="icon" href="https://images.seeklogo.com/logo-png/40/2/koenigsegg-logo-png_seeklogo-408053.png" type="image/png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: url('https://p4.wallpaperbetter.com/wallpaper/105/1010/404/car-koenigsegg-agera-r-wallpaper-preview.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 50px 20px;
+      min-height: 100vh;
+      
+    }
+
+    .accordion {
+      width: 100%;
+      max-width: 400px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      overflow: hidden;
+      backdrop-filter: blur(5px);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid #ffffff;
+    }
+
+    .accordion-header {
+      background-color: #ffffff;
+      padding: 15px 20px;
+      cursor: pointer;
+      position: relative;
+      transition: background 0.3s ease;
+    }
+
+    .accordion-header:hover {
+      background-color: #f0f0f0;
+    }
+
+    .accordion-header::after {
+      content: '+';
+      position: absolute;
+      right: 20px;
+      font-size: 20px;
+      transition: transform 0.3s;
+    }
+
+    .accordion-header.active::after {
+      content: '-';
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      background-color: #fff;
+      transition: max-height 0.3s ease;
+      padding: 0 20px;
+    }
+
+    .accordion-content p {
+      padding: 15px 0 10px;
+      color: #333;
+    }
+
+    .accordion-content img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .accordion-content button {
+      display: inline-block;
+      padding: 10px;
+      background-color: #ffffff;
+      color: white;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-bottom: 4px;
+    }
+
+    .accordion-content button:hover {
+      background-color: #ffffff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      width: 100%;
+      color: rgb(255, 255, 255);
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+      .header-with-img {
+  display: flex;
+  align-items: center;
+  gap: 12px; 
+  margin-bottom: 15px;
+}
+
+.header-with-img img {
+  width: 15px; 
+  height: 15px; 
+  object-fit: cover;
+  border-radius: 6px; 
+}
+
+    }
+    .logoinstagram {
+  width: 20%;
+  height: 20px;
+  object-fit: contain;
+  border: 3px solid #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+.boton-aparte {
+  margin-top: 80px;
+  text-align: center;
+}
+.menu-secundario {
+  margin-top: 40px;       
+  text-align: center;     
+}
+
+.menu-secundario button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #000000; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.menu-secundario button:hover {
+  background-color: #000000;
+}
+
+
+
+
+
+  </style>
+</head>
+<body>
+
+  <div>
+    <div class="header-with-img">
+  <h1>Koenigsegg</h1>
+</div>
+
+
+    <div class="accordion">
+
+      <div class="accordion-item">
+        <div class="accordion-header">Modelo mas reciente:</div>
+        <div class="accordion-content">
+          <img src="https://www.gamereactor.eu/media/96/koenigseggbelievesjesko_4289633b.jpg" alt="Imagen de Noticias">
+          <p>Consulta las últimas noticias y novedades de la plataforma
+            <button onclick="alert('Ir a Noticias')">Ver Noticias</button>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Mas modelos: Galería</div>
+        <div class="accordion-content">
+          <img src="https://www.supervettura.com/blobs/Cars/96/03b61a3d-2433-4f46-b240-3eb193c1d68c.jpg?width=1920&height=1080&mode=crop" alt="Imagen de Galería">
+          <img src="https://hips.hearstapps.com/hmg-prod/images/koenigsegg-regera-mmp-1-1591115837.jpg?crop=0.779xw:0.660xh;0.0945xw,0.230xh&resize=1200:*" alt="Imagen de Galería">
+          <img src="https://www.carage.net/media/fullhd/gemera.jpg">
+          <img src="https://hips.hearstapps.com/hmg-prod/amv-prod-cad-assets/images/14q4/638369/2015-koenigsegg-one1-first-drive-review-car-and-driver-photo-654233-s-original.jpg?fill=1:1&resize=1200:*">
+          <p>Explora nuestra galería de imágenes destacadas.</p>
+          <button onclick="alert('Ir a Galería')">Ver Galería</button>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Sobre nosotros: Información</div>
+        <div class="accordion-content">
+          <img src="https://car-logos.b-cdn.net/wp-content/uploads/2023/03/koenigsegg-logo-2020-present-scaled.webp" alt="Imagen de Información">
+          <p>Koenigsegg es un fabricante sueco de superdeportivos de lujo, fundado en 1994 por Christian von Koenigsegg, conocido por su tecnología innovadora, rendimiento de vanguardia y diseños exclusivos, buscando crear vehículos de alto rendimiento sin concesiones. La compañía se ha destacado por patentar tecnologías como el sistema de gestión electrónica avanzada, la aerodinámica activa y sistemas de propulsión híbridos, que mejoran la potencia, la eficiencia y la seguridad de sus coches.  Conoce más sobre quiénes somos y lo que hacemos.</p>
+          <button onclick="window.location.href='//www.koenigsegg.com/home'">Saber más</button>
+
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">Contacto:</div>
+        <div class="accordion-content">
+          <p>Contáctanos para soporte o consultas generales.</p>
+          <button onclick="window.location.href='//www.instagram.com/koenigsegg'" class="logoinstragram">
+  <img src="https://cdn-icons-png.flaticon.com/512/4401/4401407.png" alt="logoinstagram" />
+</button>
+<div class="boton-aparte">
+  <button onclick="window.location.href='otra-pagina.html'">Ir a otra página</button>
+</div>
+
+
+<div class="menu-secundario">
+  <button onclick="window.location.href='//www.koenigsegg.com/home'">Pagina oficial</button>
+</div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const headers = document.querySelectorAll('.accordion-header');
+
+    headers.forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        const isOpen = header.classList.contains('active');
+
+        
+        document.querySelectorAll('.accordion-header').forEach(h => h.classList.remove('active'));
+        document.querySelectorAll('.accordion-content').forEach(c => c.style.maxHeight = null);
+
+        
+        if (!isOpen) {
+          header.classList.add('active');
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
